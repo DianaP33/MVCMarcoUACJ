@@ -1,0 +1,151 @@
+{
+  "version": 3,
+  "targets": {
+    "net9.0": {
+      "App/1.0.0": {
+        "type": "project",
+        "framework": ".NETCoreApp,Version=v9.0",
+        "compile": {
+          "bin/placeholder/App.dll": {}
+        },
+        "runtime": {
+          "bin/placeholder/App.dll": {}
+        }
+      },
+      "Infrastructure/1.0.0": {
+        "type": "project",
+        "framework": ".NETCoreApp,Version=v9.0",
+        "dependencies": {
+          "App": "1.0.0"
+        },
+        "compile": {
+          "bin/placeholder/Infrastructure.dll": {}
+        },
+        "runtime": {
+          "bin/placeholder/Infrastructure.dll": {}
+        }
+      },
+      "TiendaCleanVS/1.0.0": {
+        "type": "project",
+        "framework": ".NETCoreApp,Version=v9.0",
+        "dependencies": {
+          "App": "1.0.0",
+          "Infrastructure": "1.0.0"
+        },
+        "compile": {
+          "bin/placeholder/TiendaCleanVS.dll": {}
+        },
+        "runtime": {
+          "bin/placeholder/TiendaCleanVS.dll": {}
+        },
+        "frameworkReferences": [
+          "Microsoft.AspNetCore.App"
+        ]
+      }
+    }
+  },
+  "libraries": {
+    "App/1.0.0": {
+      "type": "project",
+      "path": "../App/App.csproj",
+      "msbuildProject": "../App/App.csproj"
+    },
+    "Infrastructure/1.0.0": {
+      "type": "project",
+      "path": "../Infrastructure/Infrastructure.csproj",
+      "msbuildProject": "../Infrastructure/Infrastructure.csproj"
+    },
+    "TiendaCleanVS/1.0.0": {
+      "type": "project",
+      "path": "../TiendaCleanVS/TiendaCleanVS.csproj",
+      "msbuildProject": "../TiendaCleanVS/TiendaCleanVS.csproj"
+    }
+  },
+  "projectFileDependencyGroups": {
+    "net9.0": [
+      "App >= 1.0.0",
+      "Infrastructure >= 1.0.0",
+      "TiendaCleanVS >= 1.0.0"
+    ]
+  },
+  "packageFolders": {
+    "C:\\Users\\diana.pasillas\\.nuget\\packages\\": {},
+    "D:\\Program Files (x86)\\Microsoft Visual Studio\\Shared\\NuGetPackages": {}
+  },
+  "project": {
+    "version": "1.0.0",
+    "restore": {
+      "projectUniqueName": "D:\\Diana\\Rectoría\\Curso MVC Marco\\TiendaCleanVS\\Test\\Test.csproj",
+      "projectName": "Test",
+      "projectPath": "D:\\Diana\\Rectoría\\Curso MVC Marco\\TiendaCleanVS\\Test\\Test.csproj",
+      "packagesPath": "C:\\Users\\diana.pasillas\\.nuget\\packages\\",
+      "outputPath": "D:\\Diana\\Rectoría\\Curso MVC Marco\\TiendaCleanVS\\Test\\obj\\",
+      "projectStyle": "PackageReference",
+      "fallbackFolders": [
+        "D:\\Program Files (x86)\\Microsoft Visual Studio\\Shared\\NuGetPackages"
+      ],
+      "configFilePaths": [
+        "C:\\Users\\diana.pasillas\\AppData\\Roaming\\NuGet\\NuGet.Config",
+        "C:\\Program Files (x86)\\NuGet\\Config\\Microsoft.VisualStudio.FallbackLocation.config",
+        "C:\\Program Files (x86)\\NuGet\\Config\\Microsoft.VisualStudio.Offline.config"
+      ],
+      "originalTargetFrameworks": [
+        "net9.0"
+      ],
+      "sources": {
+        "C:\\Program Files (x86)\\Microsoft SDKs\\NuGetPackages\\": {},
+        "C:\\Program Files\\dotnet\\library-packs": {},
+        "https://api.nuget.org/v3/index.json": {}
+      },
+      "frameworks": {
+        "net9.0": {
+          "targetAlias": "net9.0",
+          "projectReferences": {
+            "D:\\Diana\\Rectoría\\Curso MVC Marco\\TiendaCleanVS\\App\\App.csproj": {
+              "projectPath": "D:\\Diana\\Rectoría\\Curso MVC Marco\\TiendaCleanVS\\App\\App.csproj"
+            },
+            "D:\\Diana\\Rectoría\\Curso MVC Marco\\TiendaCleanVS\\Infrastructure\\Infrastructure.csproj": {
+              "projectPath": "D:\\Diana\\Rectoría\\Curso MVC Marco\\TiendaCleanVS\\Infrastructure\\Infrastructure.csproj"
+            },
+            "D:\\Diana\\Rectoría\\Curso MVC Marco\\TiendaCleanVS\\TiendaCleanVS\\TiendaCleanVS.csproj": {
+              "projectPath": "D:\\Diana\\Rectoría\\Curso MVC Marco\\TiendaCleanVS\\TiendaCleanVS\\TiendaCleanVS.csproj"
+            }
+          }
+        }
+      },
+      "warningProperties": {
+        "warnAsError": [
+          "NU1605"
+        ]
+      },
+      "restoreAuditProperties": {
+        "enableAudit": "true",
+        "auditLevel": "low",
+        "auditMode": "direct"
+      },
+      "SdkAnalysisLevel": "9.0.300"
+    },
+    "frameworks": {
+      "net9.0": {
+        "targetAlias": "net9.0",
+        "imports": [
+          "net461",
+          "net462",
+          "net47",
+          "net471",
+          "net472",
+          "net48",
+          "net481"
+        ],
+        "assetTargetFallback": true,
+        "warn": true,
+        "frameworkReferences": {
+          "Microsoft.NETCore.App": {
+            "privateAssets": "all"
+          }
+        },
+        "runtimeIdentifierGraphPath": "C:\\Program Files\\dotnet\\sdk\\9.0.309/PortableRuntimeIdentifierGraph.json"
+      }
+    }
+  }
+}

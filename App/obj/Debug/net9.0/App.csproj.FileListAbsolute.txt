@@ -1,0 +1,11 @@
+D:\Diana\Rectoría\Curso MVC Marco\TiendaCleanVS\App\bin\Debug\net9.0\App.deps.json
+D:\Diana\Rectoría\Curso MVC Marco\TiendaCleanVS\App\bin\Debug\net9.0\App.dll
+D:\Diana\Rectoría\Curso MVC Marco\TiendaCleanVS\App\bin\Debug\net9.0\App.pdb
+D:\Diana\Rectoría\Curso MVC Marco\TiendaCleanVS\App\obj\Debug\net9.0\App.GeneratedMSBuildEditorConfig.editorconfig
+D:\Diana\Rectoría\Curso MVC Marco\TiendaCleanVS\App\obj\Debug\net9.0\App.AssemblyInfoInputs.cache
+D:\Diana\Rectoría\Curso MVC Marco\TiendaCleanVS\App\obj\Debug\net9.0\App.AssemblyInfo.cs
+D:\Diana\Rectoría\Curso MVC Marco\TiendaCleanVS\App\obj\Debug\net9.0\App.csproj.CoreCompileInputs.cache
+D:\Diana\Rectoría\Curso MVC Marco\TiendaCleanVS\App\obj\Debug\net9.0\App.dll
+D:\Diana\Rectoría\Curso MVC Marco\TiendaCleanVS\App\obj\Debug\net9.0\refint\App.dll
+D:\Diana\Rectoría\Curso MVC Marco\TiendaCleanVS\App\obj\Debug\net9.0\App.pdb
+D:\Diana\Rectoría\Curso MVC Marco\TiendaCleanVS\App\obj\Debug\net9.0\ref\App.dll

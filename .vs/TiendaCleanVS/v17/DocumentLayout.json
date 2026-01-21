@@ -1,0 +1,163 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "D:\\Diana\\Rector\u00EDa\\Curso MVC Marco\\TiendaCleanVS\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{D0D969BE-4EF6-4626-82EA-8E1FBFB280A6}|TiendaCleanVS\\TiendaCleanVS.csproj|d:\\diana\\rector\u00EDa\\curso mvc marco\\tiendacleanvs\\tiendacleanvs\\tools\\output.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D0D969BE-4EF6-4626-82EA-8E1FBFB280A6}|TiendaCleanVS\\TiendaCleanVS.csproj|solutionrelative:tiendacleanvs\\tools\\output.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D0D969BE-4EF6-4626-82EA-8E1FBFB280A6}|TiendaCleanVS\\TiendaCleanVS.csproj|d:\\diana\\rector\u00EDa\\curso mvc marco\\tiendacleanvs\\tiendacleanvs\\tools\\ioutput.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D0D969BE-4EF6-4626-82EA-8E1FBFB280A6}|TiendaCleanVS\\TiendaCleanVS.csproj|solutionrelative:tiendacleanvs\\tools\\ioutput.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D0D969BE-4EF6-4626-82EA-8E1FBFB280A6}|TiendaCleanVS\\TiendaCleanVS.csproj|d:\\diana\\rector\u00EDa\\curso mvc marco\\tiendacleanvs\\tiendacleanvs\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D0D969BE-4EF6-4626-82EA-8E1FBFB280A6}|TiendaCleanVS\\TiendaCleanVS.csproj|solutionrelative:tiendacleanvs\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D0D969BE-4EF6-4626-82EA-8E1FBFB280A6}|TiendaCleanVS\\TiendaCleanVS.csproj|d:\\diana\\rector\u00EDa\\curso mvc marco\\tiendacleanvs\\tiendacleanvs\\controllers\\homecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D0D969BE-4EF6-4626-82EA-8E1FBFB280A6}|TiendaCleanVS\\TiendaCleanVS.csproj|solutionrelative:tiendacleanvs\\controllers\\homecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 17,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "IOutput.cs",
+              "DocumentMoniker": "D:\\Diana\\Rector\u00EDa\\Curso MVC Marco\\TiendaCleanVS\\TiendaCleanVS\\Tools\\IOutput.cs",
+              "RelativeDocumentMoniker": "TiendaCleanVS\\Tools\\IOutput.cs",
+              "ToolTip": "D:\\Diana\\Rector\u00EDa\\Curso MVC Marco\\TiendaCleanVS\\TiendaCleanVS\\Tools\\IOutput.cs",
+              "RelativeToolTip": "TiendaCleanVS\\Tools\\IOutput.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAcAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-20T21:22:41.779Z",
+              "IsPinned": true,
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{34e76e81-ee4a-11d0-ae2e-00a0c90fffc3}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{25f7e850-ffa1-11d0-b63f-00a0c922e851}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:128:0:{13b12e3e-c1b4-4539-9371-4fe9a0d523fc}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:130:0:{13b12e3e-c1b4-4539-9371-4fe9a0d523fc}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:131:0:{116d2292-e37d-41cd-a077-ebacac4c8cc4}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{1c4feeaa-4718-4aa9-859d-94ce25d182ba}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:132:0:{13b12e3e-c1b4-4539-9371-4fe9a0d523fc}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:133:0:{13b12e3e-c1b4-4539-9371-4fe9a0d523fc}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:130:0:{116d2292-e37d-41cd-a077-ebacac4c8cc4}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:129:0:{116d2292-e37d-41cd-a077-ebacac4c8cc4}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:130:0:{1fc202d4-d401-403c-9834-5b218574bb67}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{3ae79031-e1bc-11d0-8f78-00a0c9110057}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{eefa5220-e298-11d0-8f78-00a0c9110057}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{aa2115a1-9712-457b-9047-dbb71ca2cdd2}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:129:0:{1fc202d4-d401-403c-9834-5b218574bb67}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:128:0:{116d2292-e37d-41cd-a077-ebacac4c8cc4}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Output.cs",
+              "DocumentMoniker": "D:\\Diana\\Rector\u00EDa\\Curso MVC Marco\\TiendaCleanVS\\TiendaCleanVS\\Tools\\Output.cs",
+              "RelativeDocumentMoniker": "TiendaCleanVS\\Tools\\Output.cs",
+              "ToolTip": "D:\\Diana\\Rector\u00EDa\\Curso MVC Marco\\TiendaCleanVS\\TiendaCleanVS\\Tools\\Output.cs",
+              "RelativeToolTip": "TiendaCleanVS\\Tools\\Output.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-20T20:49:47.324Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Program.cs",
+              "DocumentMoniker": "D:\\Diana\\Rector\u00EDa\\Curso MVC Marco\\TiendaCleanVS\\TiendaCleanVS\\Program.cs",
+              "RelativeDocumentMoniker": "TiendaCleanVS\\Program.cs",
+              "ToolTip": "D:\\Diana\\Rector\u00EDa\\Curso MVC Marco\\TiendaCleanVS\\TiendaCleanVS\\Program.cs",
+              "RelativeToolTip": "TiendaCleanVS\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAAaAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-20T20:48:44.123Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "HomeController.cs",
+              "DocumentMoniker": "D:\\Diana\\Rector\u00EDa\\Curso MVC Marco\\TiendaCleanVS\\TiendaCleanVS\\Controllers\\HomeController.cs",
+              "RelativeDocumentMoniker": "TiendaCleanVS\\Controllers\\HomeController.cs",
+              "ToolTip": "D:\\Diana\\Rector\u00EDa\\Curso MVC Marco\\TiendaCleanVS\\TiendaCleanVS\\Controllers\\HomeController.cs",
+              "RelativeToolTip": "TiendaCleanVS\\Controllers\\HomeController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA8AAAAsAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-20T20:46:19.635Z",
+              "EditorCaption": ""
+            }
+          ]
+        },
+        {
+          "DockedWidth": 153,
+          "SelectedChildIndex": -1,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{d78612c7-9962-4b83-95d9-268046dad23a}"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
